@@ -9,7 +9,7 @@ public class Chocola_Problem {
         Integer costVer[] = {2,1,3,1,4}; 
         Integer costHori[] = {4,1,2};
 
-        //sorting both array in reverse order
+        //sorting both array in decending order
         Arrays.sort(costVer,Collections.reverseOrder());
         Arrays.sort(costHori,Collections.reverseOrder());
 
